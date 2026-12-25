@@ -1,0 +1,5 @@
+/config/local.php
+/storage/products/*
+!/storage/products/.gitkeep
+!/storage/products/no-image.png
+!/storage/products/prod_*.png
